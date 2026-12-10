@@ -899,7 +899,8 @@ class Arena:
             if not d or not d["sampiyon"] or not g:
                 raise ValueError("turnuva bitmedi ya da boyle bir gladyator yok")
             os.makedirs(self.cikti_klasoru, exist_ok=True)
-            dosya = f"{time.strftime('%Y%m%d-%H%M%S')}_{re.sub(r'[^\w-]+', '_', ad).strip('_') or 'cozum'}.md"
+            temiz_ad = re.sub(r'[^\w-]+', '_', ad).strip('_') or 'cozum'
+            dosya = f"{time.strftime('%Y%m%d-%H%M%S')}_{temiz_ad}.md"
             with open(os.path.join(self.cikti_klasoru, dosya), "w", encoding="utf-8") as f:
                 f.write(f"# {ad}\n\n{d['gorev']}\n\n_{g['yaklasim']}_\n\n{g['cozum']}\n")
             d = {**d, "secilen": ad}
