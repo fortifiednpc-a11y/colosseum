@@ -1,0 +1,43 @@
+{
+  "gorev": "Küçük bir kafe için akılda kalan, kısa bir ad öner ve neden iyi olduğunu iki cümleyle açıkla.",
+  "olcut": "Akılda kalıcılık, telaffuz kolaylığı, özgünlük.",
+  "gladyator": 8,
+  "soz_sayisi": 4,
+  "dil": "tr",
+  "hiz": 1,
+  "port": 8642,
+  "zaman_asimi": 300,
+  "baglantilar": [
+    {"ad": "ollama", "tur": "ollama", "base_url": "http://127.0.0.1:11434", "api_key_env": ""},
+    {"ad": "openai", "tur": "api", "base_url": "https://api.openai.com/v1", "api_key_env": "OPENAI_API_KEY"}
+  ],
+  "arka_uclar": [
+    {"ad": "ollama", "baglanti": "ollama", "model": "qwen3:8b", "sicaklik": 0.8, "dusunme": "none"},
+    {"ad": "openai", "baglanti": "openai", "model": "gpt-4o-mini", "sicaklik": 0.3}
+  ],
+  "gladyator_uclari": ["ollama"],
+  "konsuller": [
+    {"ad": "Cato", "uc": "openai"},
+    {"ad": "Cicero", "uc": "openai"},
+    {"ad": "Brutus", "uc": "ollama"}
+  ],
+  "kurul": "bagimsiz",
+  "ad_kaynagi": "model",
+  "gladyator_adlari": [],
+  "tema": {
+    "ad": "koloseum",
+    "arena_adi": "KOLEZYUM",
+    "sahne": "koloseum",
+    "seyirci": "cok",
+    "renk": {"zemin": "#e3c48f", "tribun": "#2a2120", "duvar": "#4a3a33", "sancak": "#c8342b", "altin": "#f2c14e"},
+    "roller": {"gladyator": "Gladyatör", "gladyatorler": "Gladyatörler", "konsul": "Konsül", "konsuller": "Konsüller", "imparator": "İmparator"},
+    "imparator": {"ad": "Marcus", "unvan": "İmparator", "pelerin": "#6b2d8f", "tac_rengi": "#f2c14e", "tac": "defne", "loca": "#c8342b"},
+    "konsuller": [
+      {"cuppe": "#eeeae0", "aksesuar": "defne"},
+      {"cuppe": "#e8e0f0", "aksesuar": "baslik"},
+      {"cuppe": "#f0e6d6", "aksesuar": "yok"}
+    ],
+    "gladyatorler": [],
+    "duzen": null
+  }
+}
